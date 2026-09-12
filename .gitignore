@@ -1,3 +1,9 @@
 node_modules
 kibucu.db
 .env
+node_modules
+kibucu.db
+kibucu.db-shm
+kibucu.db-wal
+fix1.sh
+.env
